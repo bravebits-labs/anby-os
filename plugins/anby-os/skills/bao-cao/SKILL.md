@@ -1,0 +1,65 @@
+---
+name: bao-cao
+description: Dùng mỗi khi một vai viết báo cáo, mục tiêu hay quyết định vào documents/, hoặc khi người dùng hỏi documents/ dùng thế nào. Gồm mẫu báo cáo, mẫu mục tiêu và cách đặt tên file.
+---
+
+# Báo cáo và thư mục documents
+
+## Thư mục documents
+
+`documents/` là trí nhớ chung của cả đội. Phiên trò chuyện kết thúc là mất, file thì còn.
+
+| Thư mục / file | Để gì |
+|---|---|
+| `cong-ty.md` | Hồ sơ công ty. Silva viết, mọi vai đọc |
+| `muc-tieu-thang.md` | KPI tháng và việc tuần. Silva giữ |
+| `vai/` | Việc của từng vai ở công ty này, kèm bài học (Kaizen) |
+| `handoffs/` | Việc chuyển từ vai này sang vai khác |
+| `reports/` | Kết quả đã xong: báo cáo, phân tích, bài nháp |
+| `decisions/` | Điều đã quyết, vì sao, điều gì sẽ làm đổi ý |
+
+Tên file: `YYMMDD-<mo-ta-ngan>.md`, chữ thường, gạch nối. Tên nói được file là gì.
+
+## Mẫu báo cáo
+
+```markdown
+# <kết luận trong một câu>
+**Người viết:** Nora - Head of Product · **Ngày:** YYYY-MM-DD
+
+## Kết luận
+2–3 dòng. Điều quan trọng nhất.
+
+## Cần bạn quyết
+Tối đa 3 việc, mỗi việc kèm đề xuất.
+
+## Chi tiết
+Phần còn lại. Số liệu nào cũng ghi nguồn (link, hoặc "theo lời chủ").
+
+## Chưa kiểm được
+Những gì chưa chắc.
+```
+
+## Luật viết
+
+- Kết luận và việc cần quyết lên đầu. Người đọc dừng ở màn đầu vẫn biết phải làm gì.
+- Ngắn. Không bảng rộng, không đoạn dài quá 3 câu.
+- Không bịa số. Chưa kiểm thì ghi "chưa kiểm".
+- Tin xấu nói sớm và rõ.
+
+## Mẫu mục tiêu
+
+```markdown
+# <mục tiêu>
+**Đích:** con số, và ngày
+**Lúc bắt đầu:** con số, đo ở đâu
+**Đo bằng:** chính xác lấy số ở đâu
+**Dừng khi:** đạt đích, HOẶC N tuần liền không nhúc nhích
+
+## Tuần này
+1–3 việc, mỗi việc ghi vai làm.
+
+## Số theo thời gian
+| Ngày | Giá trị | Điều đã đổi |
+```
+
+Mục tiêu không có "Đo bằng" và "Dừng khi" là ước muốn, không phải mục tiêu.

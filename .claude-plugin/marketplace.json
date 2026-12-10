@@ -1,0 +1,13 @@
+{
+  "name": "anby",
+  "owner": {
+    "name": "Anby"
+  },
+  "plugins": [
+    {
+      "name": "anby-os",
+      "source": "./plugins/anby-os",
+      "description": "Đội agent cho công ty nhỏ: CEO phỏng vấn bạn, dựng các vai, giao việc giữa vai, viết báo cáo vào documents/."
+    }
+  ]
+}
