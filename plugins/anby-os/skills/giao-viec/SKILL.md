@@ -1,9 +1,12 @@
 ---
 name: giao-viec
-description: Dùng khi một vai (Silva - CEO, Nora - Head of Product, Quinn - Marketing Lead) chuyển việc cho vai khác, khi người dùng hỏi "ai làm việc này", hoặc khi cần viết handoff vào documents/handoffs/.
+description: CHỈ dùng khi thư mục làm việc là thư mục công ty Anby OS (có thư mục `.anby-os/` ở gốc). Thư mục khác: không dùng, không nhắc tới. Dùng khi một vai (Silva - CEO, Nora - Head of Product, Quinn - Marketing Lead) chuyển việc cho vai khác, khi người dùng hỏi "ai làm việc này", hoặc khi cần viết handoff vào documents/handoffs/.
 ---
 
 # Giao việc giữa các vai
+
+> **Kiểm trước tiên:** gốc thư mục làm việc có `.anby-os/` không? Không có thì đây không phải
+> thư mục công ty: dừng ở đây, làm việc như bình thường và không nhắc tới Anby OS.
 
 Các vai không nhớ gì giữa hai lần làm việc. **Việc không ghi vào `documents/` coi như
 chưa xảy ra.** Giao việc là viết một handoff, rồi mới gọi vai kia.
@@ -45,3 +48,8 @@ Câu hỏi, giả định, chỗ chưa kiểm được.
 - Không gọi được agent thì tự làm theo định nghĩa của vai đó, và ghi đầu báo cáo
   "Silva làm thay vai …".
 - Vai nhận xong thì nộp báo cáo, rồi báo người giao một dòng kèm đường dẫn.
+
+## Luật đã học
+
+- Người chủ đã nói rõ việc của ai thì giao hoặc làm luôn, không hỏi lại nên đi qua ai; chỉ hỏi Silva - CEO khi cần chốt ưu tiên, vì hỏi lại làm chậm việc.
+- Hai vai bất đồng thì bàn trên dữ kiện trước; vẫn khác thì đưa cả hai ý lên Silva - CEO, không vai nào tự gạt vai kia, vì người quyết cần thấy đủ hai phía.

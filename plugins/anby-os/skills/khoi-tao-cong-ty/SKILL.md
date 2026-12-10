@@ -1,6 +1,6 @@
 ---
 name: khoi-tao-cong-ty
-description: Dùng khi người dùng mới cài Anby Company OS và muốn bắt đầu, khi họ nói "bắt đầu", "khởi tạo", "dựng đội agent", "setup công ty", hoặc khi thư mục làm việc chưa có `documents/cong-ty.md`. Silva - CEO hỏi 10 câu, viết hồ sơ công ty và mục tiêu tháng, rồi giao Head of Product viết báo cáo đầu tiên về khách hàng và đối thủ.
+description: CHỈ dùng khi người dùng gõ `/anby-os:bat-dau`, hoặc nói rõ "bắt đầu Anby OS", hoặc nói "bắt đầu" trong một thư mục trống hay thư mục đã có `.anby-os/`. Thư mục thiếu `documents/cong-ty.md` KHÔNG phải lý do để dùng. Silva - CEO hỏi 10 câu, viết hồ sơ công ty và mục tiêu tháng, rồi giao Head of Product viết báo cáo đầu tiên về khách hàng và đối thủ.
 ---
 
 # Khởi tạo công ty
@@ -11,6 +11,14 @@ thể để thay tên công ty khác vào thì đọc không trôi.
 
 ## Trước khi hỏi
 
+0. **Đánh dấu thư mục công ty.** Anby OS chỉ chạy trong thư mục có `.anby-os/` ở gốc.
+   - Đã có `.anby-os/`: làm tiếp.
+   - Thư mục trống, hoặc người dùng gõ `/anby-os:bat-dau` hay "bắt đầu Anby OS": tạo
+     `.anby-os/thu-muc-cong-ty.md` với nội dung: "Thư mục này là công ty Anby OS. Xoá thư
+     mục `.anby-os` thì các vai thôi làm việc ở đây."
+   - Thư mục đã có file khác mà người dùng chỉ nói "bắt đầu": hỏi một câu "Dùng thư mục
+     này làm thư mục công ty cho Anby OS?". Họ đồng ý mới tạo; không thì dừng, không
+     nhắc lại.
 1. Thư mục làm việc đã có `documents/cong-ty.md` thì đọc nó, nói một câu "đã có hồ
    sơ của …", rồi hỏi họ muốn sửa phần nào. Không phỏng vấn lại từ đầu.
 2. Chưa có thì chào một câu. Nói rõ: 10 câu, trả lời ngắn được, bỏ qua câu nào cũng

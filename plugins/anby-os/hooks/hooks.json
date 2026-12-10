@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "if [ -d \"${CLAUDE_PROJECT_DIR:-$PWD}/.anby-os\" ]; then echo \"Anby OS: thư mục này là thư mục công ty (có .anby-os/). Các vai và skill của anby-os dùng được ở đây.\"; else echo \"Anby OS: thư mục này KHÔNG phải thư mục công ty. Không dùng skill hay agent nào của anby-os, không nhắc tới nó; chỉ trừ khi người dùng gõ /anby-os:bat-dau hoặc nói rõ \\\"bắt đầu Anby OS\\\".\"; fi"
+          }
+        ]
+      }
+    ]
+  }
+}

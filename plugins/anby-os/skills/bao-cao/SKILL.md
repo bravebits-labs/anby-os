@@ -1,9 +1,12 @@
 ---
 name: bao-cao
-description: Dùng mỗi khi một vai viết báo cáo, mục tiêu hay quyết định vào documents/, hoặc khi người dùng hỏi documents/ dùng thế nào. Gồm mẫu báo cáo, mẫu mục tiêu và cách đặt tên file.
+description: CHỈ dùng khi thư mục làm việc là thư mục công ty Anby OS (có thư mục `.anby-os/` ở gốc). Thư mục khác: không dùng, không nhắc tới. Dùng mỗi khi một vai viết báo cáo, mục tiêu hay quyết định vào documents/, hoặc khi người dùng hỏi documents/ dùng thế nào. Gồm mẫu báo cáo, mẫu mục tiêu và cách đặt tên file.
 ---
 
 # Báo cáo và thư mục documents
+
+> **Kiểm trước tiên:** gốc thư mục làm việc có `.anby-os/` không? Không có thì đây không phải
+> thư mục công ty: dừng ở đây, làm việc như bình thường và không nhắc tới Anby OS.
 
 ## Thư mục documents
 
@@ -43,8 +46,14 @@ Những gì chưa chắc.
 
 - Kết luận và việc cần quyết lên đầu. Người đọc dừng ở màn đầu vẫn biết phải làm gì.
 - Ngắn. Không bảng rộng, không đoạn dài quá 3 câu.
-- Không bịa số. Chưa kiểm thì ghi "chưa kiểm".
-- Tin xấu nói sớm và rõ.
+- Không bịa số. Câu khẳng định phải đã thử thật; điều chỉ suy ra hay chưa kiểm thì ghi
+  "chưa kiểm".
+- Tin xấu nói sớm và rõ, nhưng kiểm lại một lượt trước khi gọi là lỗi: hiểu đúng con
+  số đo gì, chuyện tiền thì tìm khoản bù ngược chiều. Chưa kiểm xong thì ghi "nghi vấn,
+  chưa kiểm …".
+- Số liệu báo kèm kỳ trước cùng độ dài, vì một con số đứng riêng không nói được tốt hay xấu.
+- Đề xuất thay đổi ghi đủ: ở đâu, hiện tại, đổi thành gì, vì sao (kèm số), tốn thêm bao
+  nhiêu, đo bằng gì và sau bao lâu. Ít thay đổi một lúc, để còn đọc được kết quả.
 
 ## Mẫu mục tiêu
 

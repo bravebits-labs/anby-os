@@ -1,0 +1,33 @@
+# Changelog
+
+## 0.1.2 (2026-12-10)
+
+- Anby OS chỉ làm việc trong thư mục công ty (có `.anby-os/`, tạo lúc bắt đầu); ở thư mục khác các vai và skill không xen vào. Khởi tạo chỉ chạy khi bạn gõ `/anby-os:bat-dau` hoặc nói "bắt đầu Anby OS". README hướng dẫn cài riêng cho thư mục công ty.
+- Người kiểm hay vai khác chỉ ra chỗ sai cũng phải ghi kaizen (plugins/anby-os/skills/kaizen/SKILL.md)
+- Chỉ báo "đã bắt đầu" khi đã có kết quả nhìn thấy được (plugins/anby-os/skills/kaizen/SKILL.md)
+- Không nhắn người chủ khi không có gì mới (plugins/anby-os/skills/kaizen/SKILL.md)
+- Tự gỡ được thì không dừng chờ người chủ, chỉ đưa câu hỏi cần họ chọn (plugins/anby-os/skills/kaizen/SKILL.md)
+- Lời duyệt chỉ đến từ người chủ và chỉ cho đúng thay đổi đã liệt kê (plugins/anby-os/skills/kaizen/SKILL.md)
+- Đọc ghi chép mới nhất trước mỗi bước lớn và trước khi hỏi người chủ (plugins/anby-os/skills/kaizen/SKILL.md)
+- Loại tài khoản thử và nội bộ khỏi mọi con số (plugins/anby-os/skills/kaizen/SKILL.md)
+- Thấy tiền mất vô ích thì báo ngay kèm đề xuất, không tự dừng (plugins/anby-os/skills/kaizen/SKILL.md)
+- Ước lượng theo thời gian máy chạy (plugins/anby-os/skills/kaizen/SKILL.md)
+- Trả lời góp ý tính năng của khách: cảm ơn, ghi nhận, không hứa ngày, không hỏi dồn (plugins/anby-os/skills/kaizen/SKILL.md)
+- Trả lời khách lòng vòng thì xin lỗi ở cuối cuộc trò chuyện (plugins/anby-os/skills/kaizen/SKILL.md)
+- Người chủ đã nói rõ việc của ai thì giao hoặc làm luôn (plugins/anby-os/skills/giao-viec/SKILL.md)
+- Hai vai bất đồng thì bàn trên dữ kiện, rồi đưa cả hai ý lên Silva - CEO (plugins/anby-os/skills/giao-viec/SKILL.md)
+- Làm rõ luật không bịa số: câu khẳng định phải đã thử thật (plugins/anby-os/skills/bao-cao/SKILL.md)
+- Làm rõ luật tin xấu: kiểm lại một lượt trước khi gọi là lỗi (plugins/anby-os/skills/bao-cao/SKILL.md)
+- Số liệu báo kèm kỳ trước cùng độ dài (plugins/anby-os/skills/bao-cao/SKILL.md)
+- Đề xuất thay đổi ghi đủ chỗ, giá trị cũ và mới, lý do, chi phí, cách đo (plugins/anby-os/skills/bao-cao/SKILL.md)
+- Silva - CEO kiểm tiến độ sớm bằng kết quả nhìn thấy được (plugins/anby-os/agents/silva-ceo.md)
+- Silva - CEO báo tình hình theo đầu việc, kèm vai đang làm (plugins/anby-os/agents/silva-ceo.md)
+- Silva - CEO neo chỉ tiêu tuần vào nhịp thật gần đây (plugins/anby-os/agents/silva-ceo.md)
+- Silva - CEO viết trang kế hoạch bằng giọng người chủ và giữ khung cũ (plugins/anby-os/agents/silva-ceo.md)
+- Nora - Head of Product cập nhật góp ý và đề xuất mỗi lần ra bản mới (plugins/anby-os/agents/nora-head-of-product.md)
+- Nora - Head of Product đưa đủ bản mẫu tính năng mới để duyệt một lần (plugins/anby-os/agents/nora-head-of-product.md)
+- Quinn - Marketing Lead soát câu khoe tính năng với sản phẩm đang chạy và ghi điều kiện (plugins/anby-os/agents/quinn-marketing-lead.md)
+- Quinn - Marketing Lead không viết câu phủ định hay nhắc điều chưa có (plugins/anby-os/agents/quinn-marketing-lead.md)
+- Quinn - Marketing Lead nhờ soát cả hình thức lẫn chữ trước khi đưa duyệt trang mới (plugins/anby-os/agents/quinn-marketing-lead.md)
+- Quinn - Marketing Lead đo kênh bằng đăng ký, không bằng lượt bấm (plugins/anby-os/agents/quinn-marketing-lead.md)
+
