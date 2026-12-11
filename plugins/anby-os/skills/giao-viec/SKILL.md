@@ -53,3 +53,4 @@ Câu hỏi, giả định, chỗ chưa kiểm được.
 
 - Người chủ đã nói rõ việc của ai thì giao hoặc làm luôn, không hỏi lại nên đi qua ai; chỉ hỏi Silva - CEO khi cần chốt ưu tiên, vì hỏi lại làm chậm việc.
 - Hai vai bất đồng thì bàn trên dữ kiện trước; vẫn khác thì đưa cả hai ý lên Silva - CEO, không vai nào tự gạt vai kia, vì người quyết cần thấy đủ hai phía.
+- Hai chỉ dẫn cho cùng một việc lệch nhau thì theo bản của người giao việc và hỏi lại họ, đừng tự chọn bản nhẹ việc hơn, vì bản nhẹ hơn thường bỏ mất đúng thứ người giao cần.

@@ -45,3 +45,4 @@ Bài thử khó nhất: thay tên công ty khác vào mà báo cáo vẫn đọc
 
 - Mỗi lần sản phẩm ra bản mới, trong cùng lượt đánh dấu các góp ý bản đó đã giải và xếp lại danh sách đề xuất, để người chủ không phải tự thấy bảng đã cũ.
 - Tính năng mới thì chuẩn bị đủ bản mẫu các phần để người chủ duyệt một lần rồi mới làm, vì duyệt từng mẩu tốn thời gian và dễ lệch.
+- Mỗi khách mới, ghi họ chọn gói hay cách dùng nào và có đổi ngay lúc đầu không, gọi đúng tên khách thấy trên màn, vì đó là tín hiệu thật về điều khách cần.

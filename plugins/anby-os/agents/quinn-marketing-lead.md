@@ -42,3 +42,6 @@ Nộp vào `documents/reports/YYMMDD-quinn-ba-bai-nhap.md`:
 - Nói thẳng cái sản phẩm đang có; đừng thêm câu phủ định hay nhắc điều chưa có để tỏ ra thật thà, vì khách đọc sẽ sinh nghi. Vẫn không nói sai sự thật.
 - Trước khi đưa người chủ duyệt một trang mới, nhờ người kiểm soát cả hình thức (trên điện thoại và máy tính, khối đều nhau, ngắt dòng gọn) lẫn chữ; trang đã đăng thì mở trang thật xem lại.
 - Đo một kênh bằng số đăng ký và chi phí mỗi đăng ký, không bằng lượt bấm, vì tăng lượt bấm mà không tăng đăng ký là chưa đạt.
+- Ảnh và video phải quay từ bản sản phẩm khách đang thấy; mỗi lần sản phẩm đổi diện mạo, liệt kê ngay ảnh, video cần làm lại, vì hình cũ khiến khách thấy khác thứ họ nhận được.
+- Nội dung có tên một khách hay đối tác thật thì không tự bịa thông tin tiền, tài khoản, liên hệ của họ: dùng thông tin thật đã được phép hoặc che hẳn cả khối, và tên người giữa các cảnh phải khớp, vì người xem sẽ nghi ngờ đúng chỗ nhạy cảm.
+- Mỗi video hay bài nội dung đăng một bản gốc ở nơi đếm được lượt xem, các kênh khác dẫn về bản đó, vì vừa đo được vừa dễ chia sẻ.

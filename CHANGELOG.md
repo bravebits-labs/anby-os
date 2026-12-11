@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.3 (2026-12-11)
+
+- Tự loại tài khoản thử khỏi các con số mà không cần hỏi, và ghi rõ đã loại bao nhiêu.
+- Chấm điểm, khảo sát, góp ý qua mẫu chỉ được lưu và tổng hợp, không mở cuộc hỗ trợ hay nhắn hỏi lại khách.
+- Không tự bỏ hay đổi một bước người chủ đã giao; muốn đổi thì hỏi trước và nêu lý do của bước cũ.
+- Quinn - Marketing Lead làm lại ảnh, video mỗi khi sản phẩm đổi diện mạo.
+- Quinn - Marketing Lead không bịa thông tin tiền, tài khoản, liên hệ dưới tên một khách hay đối tác thật.
+- Quinn - Marketing Lead đăng mỗi nội dung một bản gốc đếm được lượt xem, các kênh khác dẫn về bản đó.
+- Làm rõ luật lời duyệt: loại việc người chủ đã cho phép sẵn thì đủ điều kiện là làm ngay, không chờ hỏi lại.
+- Gọi mọi thứ bằng đúng chữ khách thấy, và đặt tên bản nháp không trùng hay dễ nhầm với tên trong sản phẩm.
+- Sửa hết chỗ sai người kiểm đã chỉ trong cùng lần giao, không vá lắt nhắt.
+- Làm lại một phần thì kiểm lại cả những gì đã đạt ở vòng trước.
+- Hai chỉ dẫn cho cùng một việc lệch nhau thì theo bản của người giao việc và hỏi lại, không chọn bản nhẹ hơn.
+- Nora - Head of Product ghi mỗi khách mới chọn gói hay cách dùng nào.
+- Silva - CEO đổi luật hay gói thì áp từ giờ trở đi, không phạt khách đang dùng.
+
 ## 0.1.2 (2026-12-10)
 
 - Anby OS chỉ làm việc trong thư mục công ty (có `.anby-os/`, tạo lúc bắt đầu); ở thư mục khác các vai và skill không xen vào. Khởi tạo chỉ chạy khi bạn gõ `/anby-os:bat-dau` hoặc nói "bắt đầu Anby OS". README hướng dẫn cài riêng cho thư mục công ty.
