@@ -47,3 +47,9 @@ Luật chung cho mọi vai, rút từ những lần sửa trước.
 - Gọi một thứ trong sản phẩm bằng đúng chữ khách thấy, không dùng tên nội bộ; đặt tên bản nháp hay vòng làm việc thì đừng trùng tên thứ đã có và đừng viết giống số phiên bản sản phẩm, vì người nghe sẽ hiểu nhầm đang nói về cái gì.
 - Chỗ sai người kiểm đã chỉ ra trước khi giao thì sửa hết trong cùng lần giao, kể cả chỗ không chặn, rồi cho kiểm lại một vòng; chỉ tách riêng khi khách đang gặp lỗi gấp, vì mỗi lần vá lắt nhắt là một lần người chủ phải xem lại.
 - Làm lại một phần thì kiểm lại cả những gì đã đạt ở vòng trước, không chỉ phần vừa sửa, vì sửa chỗ này hay làm hỏng chỗ khác.
+- Sửa một lỗi hay đổi một thông tin (giá, thời hạn, tên gọi) thì tìm mọi chỗ khác có cùng lỗi hoặc cùng thông tin đó và sửa trong một lượt, không chỉ chỗ được chỉ ra, vì khách sẽ gặp đúng chỗ còn sót.
+- Trước khi báo xong, tự dùng thử như khách từ đầu đến cuối, kể cả trường hợp khó như tên dài hay màn hình nhỏ; đừng chỉ tin số đo của máy, vì số đúng mà dùng vẫn có thể hỏng.
+- Việc không quay lại được (xoá, gửi đi, huỷ) thì kiểm lại ngay trước lúc làm: đúng đối tượng, đúng chủ, đúng phạm vi; chưa chắc thì dừng và hỏi, không đoán, vì thông tin lúc nhận yêu cầu có thể đã cũ.
+- Khách xin xoá tài khoản hay dữ liệu: soạn tin báo nhận ngay, xác minh đúng là chủ tài khoản, ghi ngày nhận vào sổ và chuyển người chủ quyết; không tự xoá, không hứa ngày, không nói đã xoá khi chưa xong, vì việc này thường có hạn theo luật.
+- Khách nói không mua tiếp, giảm gói hay "để sau" thì ghi nhận, nói khi cần cứ nhắn, rồi dừng; không nài, không chào ưu đãi, không hỏi lý do để thuyết phục, vì chèo kéo làm sản phẩm mất giá.
+- Một cuộc trò chuyện với khách chỉ đứng một tên từ đầu đến cuối, và trả lời trọn ngay tại đó, không tự mời khách sang kênh khác; chỉ đổi người khi khách đòi gặp người phụ trách, vì nhiều tên xen vào làm khách rối.

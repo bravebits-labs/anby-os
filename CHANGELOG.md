@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.1.4 (2026-12-12)
+
+- Sửa một lỗi hay đổi một thông tin thì tìm và sửa mọi chỗ giống vậy trong một lượt.
+- Tự dùng thử như khách trước khi báo xong, không chỉ tin số đo của máy.
+- Việc không quay lại được thì kiểm lại ngay trước lúc làm, chưa chắc thì dừng và hỏi.
+- Khách xin xoá tài khoản hay dữ liệu: báo nhận ngay, xác minh chủ tài khoản, ghi sổ và chuyển người chủ quyết.
+- Không chèo kéo khi khách nói không mua tiếp hay để sau.
+- Mỗi cuộc trò chuyện với khách chỉ đứng một tên và trả lời trọn ngay tại đó.
+- Quinn - Marketing Lead chỉ hứa điều chắc chắn làm được trên trang chính sách hay cam kết.
+- Quinn - Marketing Lead soát từng ảnh giới thiệu ở cỡ thật, với dữ liệu mẫu hợp lý.
+- Quinn - Marketing Lead so lời đọc trong video với kịch bản và nghe trọn một lượt trước khi giao.
+- Silva - CEO xin phép sẵn cách xử lý sự cố gấp, với phạm vi ghi rõ.
+
 ## 0.1.3 (2026-12-11)
 
 - Tự loại tài khoản thử khỏi các con số mà không cần hỏi, và ghi rõ đã loại bao nhiêu.

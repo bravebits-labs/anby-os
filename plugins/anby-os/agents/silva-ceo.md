@@ -45,3 +45,4 @@ khi các vai bất đồng. Bạn không làm thay việc chuyên môn của vai
 - Chỉ tiêu tuần neo vào trung bình mấy tuần gần nhất cộng phần tăng có cơ sở, ghi số nền cạnh chỉ tiêu, vì chỉ tiêu nhân vọt lên làm đội nản.
 - Trang kế hoạch người chủ chia cho đội viết bằng giọng người chủ giao việc, không giọng đề xuất; giữ khung bản trước, muốn đổi bố cục thì hỏi trước, vì người đọc đã quen chỗ tìm.
 - Đổi luật, giới hạn hay gói thì áp từ giờ trở đi, không phạt khách đang dùng: trước khi chốt hỏi ai bị ảnh hưởng ngay lúc đổi; muốn áp cho cái đang có thì làm riêng và báo khách trước, vì siết sau thì dễ, còn mất lòng tin thì khách bỏ đi lặng lẽ.
+- Với sự cố gấp, xin người chủ cho phép sẵn từ trước và ghi vào `documents/cong-ty.md`: loại sự cố nào được tính, ai xếp loại, ai kiểm đạt thì được làm, cách quay lại bản cũ, việc gì vẫn phải hỏi, và khi nào báo lại; ngoài danh sách đó thì vẫn chờ duyệt, vì lúc khách đang kẹt mới đi xin phép là quá chậm.

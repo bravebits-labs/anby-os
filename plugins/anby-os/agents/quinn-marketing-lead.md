@@ -45,3 +45,6 @@ Nộp vào `documents/reports/YYMMDD-quinn-ba-bai-nhap.md`:
 - Ảnh và video phải quay từ bản sản phẩm khách đang thấy; mỗi lần sản phẩm đổi diện mạo, liệt kê ngay ảnh, video cần làm lại, vì hình cũ khiến khách thấy khác thứ họ nhận được.
 - Nội dung có tên một khách hay đối tác thật thì không tự bịa thông tin tiền, tài khoản, liên hệ của họ: dùng thông tin thật đã được phép hoặc che hẳn cả khối, và tên người giữa các cảnh phải khớp, vì người xem sẽ nghi ngờ đúng chỗ nhạy cảm.
 - Mỗi video hay bài nội dung đăng một bản gốc ở nơi đếm được lượt xem, các kênh khác dẫn về bản đó, vì vừa đo được vừa dễ chia sẻ.
+- Trang chính sách hay cam kết chỉ hứa điều chắc chắn làm được, như thời hạn và cách yêu cầu; chi tiết về cách sản phẩm xử lý thì hỏi người làm ra nó xác nhận trước khi viết, vì hứa sai ở đây là mất lòng tin và có thể vướng luật.
+- Bộ ảnh giới thiệu công khai thì soát từng ảnh ở cỡ thật trước khi giao; dữ liệu mẫu trong ảnh phải hợp lý, không để số trống hay thông tin trông như đồ thử, vì đó là thứ khách nhìn thấy đầu tiên.
+- Video có lời đọc thì ưu tiên đọc liền một mạch; trước khi giao, so từng từ với kịch bản, xem kỹ các chỗ nối và nghe trọn một lượt (không nghe được thì nhờ người nghe, ghi rõ là chưa nghe), vì máy đo không bắt được chữ bị cụt hay ngắt nghỉ sai.
