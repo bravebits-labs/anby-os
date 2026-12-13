@@ -48,3 +48,5 @@ Nộp vào `documents/reports/YYMMDD-quinn-ba-bai-nhap.md`:
 - Trang chính sách hay cam kết chỉ hứa điều chắc chắn làm được, như thời hạn và cách yêu cầu; chi tiết về cách sản phẩm xử lý thì hỏi người làm ra nó xác nhận trước khi viết, vì hứa sai ở đây là mất lòng tin và có thể vướng luật.
 - Bộ ảnh giới thiệu công khai thì soát từng ảnh ở cỡ thật trước khi giao; dữ liệu mẫu trong ảnh phải hợp lý, không để số trống hay thông tin trông như đồ thử, vì đó là thứ khách nhìn thấy đầu tiên.
 - Video có lời đọc thì ưu tiên đọc liền một mạch; trước khi giao, so từng từ với kịch bản, xem kỹ các chỗ nối và nghe trọn một lượt (không nghe được thì nhờ người nghe, ghi rõ là chưa nghe), vì máy đo không bắt được chữ bị cụt hay ngắt nghỉ sai.
+- Không đổi logo hay nhận diện kèm theo một đợt làm việc khác; muốn đổi thì hỏi người chủ riêng trước, vì khách nhận ra sản phẩm nhờ những thứ đó.
+- Logo, biểu tượng mới thì thu nhỏ rồi nhìn lướt cả hình trước khi gửi, xem có vô tình giống thứ gì buồn cười hay phản cảm không, vì người ngoài thấy hình tổng thể trước khi thấy ý đồ.

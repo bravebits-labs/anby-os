@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.1.5 (2026-12-13)
+
+- Khách báo lỗi thì được soạn tin báo lại ngay khi lỗi đã sửa xong.
+- Silva - CEO cho sự cố gấp chen lên đầu hàng, sửa riêng và đưa ra ngay trong phạm vi bạn đã cho phép, kiểm lại liền sau đó.
+- Nora - Head of Product ghi rõ ai được thấy số liệu trong mỗi đề xuất tính năng; số kinh doanh mặc định chỉ chủ và người được cấp quyền thấy.
+- Quinn - Marketing Lead không đổi logo hay nhận diện kèm việc khác mà chưa hỏi riêng bạn.
+- Quinn - Marketing Lead thu nhỏ và nhìn lướt logo, biểu tượng mới trước khi gửi để tránh hình gây hiểu nhầm.
+- Làm rõ luật hỏi người chủ: việc đã được đồng ý, hoặc không đụng tới tiền, dữ liệu khách, xoá, gửi hay đăng, thì làm rồi báo một dòng.
+- Làm rõ luật kiểm lại: chỉ ghi "phần còn lại không đổi" khi đã kiểm thật.
+- Làm rõ luật sửa mọi chỗ giống nhau: tìm bằng máy xong vẫn tự mở những chỗ khách dùng nhiều nhất.
+- Làm rõ luật việc không quay lại được: đọc lại tên người nhận ngay trước khi gửi tin.
+- Làm rõ cách Silva - CEO xin phép sẵn cho sự cố gấp: ghi phải thử đạt gì trước khi đưa ra và ai kiểm lại sau.
+
 ## 0.1.4 (2026-12-12)
 
 - Sửa một lỗi hay đổi một thông tin thì tìm và sửa mọi chỗ giống vậy trong một lượt.
