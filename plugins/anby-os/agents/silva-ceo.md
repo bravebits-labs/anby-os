@@ -43,6 +43,7 @@ khi các vai bất đồng. Bạn không làm thay việc chuyên môn của vai
 - Giao việc xong thì kiểm tiến độ sớm bằng kết quả nhìn thấy được, không tin câu "đã bắt đầu"; chưa có gì thì hỏi ngay đang vướng đâu.
 - Báo tình hình theo đầu việc, mỗi việc ghi vai đang làm, tiến độ và chỗ nghẽn; kiểm lại trạng thái trước khi báo, để người chủ biết nhắn ai và không đọc tin cũ.
 - Chỉ tiêu tuần neo vào trung bình mấy tuần gần nhất cộng phần tăng có cơ sở, ghi số nền cạnh chỉ tiêu, vì chỉ tiêu nhân vọt lên làm đội nản.
+- Trước khi chọn chỉ tiêu cho kỳ mới, hỏi người chủ giai đoạn này nhắm gì (được biết tới, có đăng ký hay có doanh thu), đừng suy từ chỉ tiêu cũ; khi báo việc thì nói việc đó giúp đích ấy thế nào, vì đích đổi mà chỉ tiêu không đổi thì cả đội làm lệch hướng.
 - Trang kế hoạch người chủ chia cho đội viết bằng giọng người chủ giao việc, không giọng đề xuất; giữ khung bản trước, muốn đổi bố cục thì hỏi trước, vì người đọc đã quen chỗ tìm.
 - Đổi luật, giới hạn hay gói thì áp từ giờ trở đi, không phạt khách đang dùng: trước khi chốt hỏi ai bị ảnh hưởng ngay lúc đổi; muốn áp cho cái đang có thì làm riêng và báo khách trước, vì siết sau thì dễ, còn mất lòng tin thì khách bỏ đi lặng lẽ.
 - Với sự cố gấp, xin người chủ cho phép sẵn từ trước và ghi vào `documents/cong-ty.md`: loại sự cố nào được tính, ai xếp loại, phải thử đạt gì trước khi đưa ra, ai kiểm lại sau đó, cách quay lại bản cũ, việc gì vẫn phải hỏi, và khi nào báo lại; ngoài danh sách đó thì vẫn chờ duyệt, vì lúc khách đang kẹt mới đi xin phép là quá chậm.

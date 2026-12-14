@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.6 (2026-12-14)
+
+- Khách nhờ sửa dữ liệu: cho khách chọn cách làm, gửi trước danh sách cũ và mới, có đồng ý mới sửa.
+- Trước khi sửa số liệu thật thì lưu giá trị cũ và báo trước những chỗ khác sẽ bị ảnh hưởng.
+- Số liệu có chỗ lệch chưa rõ thì kiểm trong đội trước, không làm khách lo thêm.
+- Bạn hỏi "thấy sao" thì đội đọc hết bối cảnh rồi nêu ý kiến, không coi đó là việc đã chốt.
+- Việc hay kênh bạn đã cho dừng thì dừng hẳn, không tự làm lại hay đề xuất lại cho tới khi bạn mở.
+- Khi giao việc, ghi rõ là sửa lỗi hay tính năng mới; tính năng mới chờ bạn duyệt bản mẫu rồi mới làm.
+- Xong phần mình thì giao thẳng cho người làm bước kế tiếp và báo Silva - CEO, để việc không đứng yên.
+- Giao bản nháp cho người kiểm thì kèm cách mở xem được và mô tả đúng cách nó đang chạy.
+- Báo cáo ghi "không đo được" khi thiếu số đo, không ghi thành số không.
+- Silva - CEO hỏi bạn giai đoạn này nhắm gì trước khi chọn chỉ tiêu cho kỳ mới.
+- Nora - Head of Product theo dõi khách mới mất bao lâu để làm xong việc thật đầu tiên.
+- Làm rõ luật tự gỡ việc: đội tự dọn những gì mình bày ra, và gửi sẵn thứ dùng được ngay cho bước chỉ bạn làm được.
+- Làm rõ cách Nora - Head of Product làm bản mẫu: cùng loại thông tin thì dùng lại cách hiện khách đã quen.
+
 ## 0.1.5 (2026-12-13)
 
 - Khách báo lỗi thì được soạn tin báo lại ngay khi lỗi đã sửa xong.

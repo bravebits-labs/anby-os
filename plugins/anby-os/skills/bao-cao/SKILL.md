@@ -52,6 +52,9 @@ Những gì chưa chắc.
   số đo gì, chuyện tiền thì tìm khoản bù ngược chiều. Chưa kiểm xong thì ghi "nghi vấn,
   chưa kiểm …".
 - Số liệu báo kèm kỳ trước cùng độ dài, vì một con số đứng riêng không nói được tốt hay xấu.
+- Không đo được thì ghi "không đo được", đừng ghi số không; trước khi báo một kênh không có kết quả, kiểm xem
+  nguồn có được ghi lại tới bước đó không. Hai nguồn lệch nhau thì nói nguồn nào đáng tin hơn và
+  vì sao, vì số không giả khiến người chủ bỏ nhầm thứ đang có ích.
 - Đề xuất thay đổi ghi đủ: ở đâu, hiện tại, đổi thành gì, vì sao (kèm số), tốn thêm bao
   nhiêu, đo bằng gì và sau bao lâu. Ít thay đổi một lúc, để còn đọc được kết quả.
 

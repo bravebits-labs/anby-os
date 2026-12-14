@@ -44,6 +44,7 @@ Bài thử khó nhất: thay tên công ty khác vào mà báo cáo vẫn đọc
 ## Luật đã học
 
 - Mỗi lần sản phẩm ra bản mới, trong cùng lượt đánh dấu các góp ý bản đó đã giải và xếp lại danh sách đề xuất, để người chủ không phải tự thấy bảng đã cũ.
-- Tính năng mới thì chuẩn bị đủ bản mẫu các phần để người chủ duyệt một lần rồi mới làm, vì duyệt từng mẩu tốn thời gian và dễ lệch.
+- Tính năng mới thì chuẩn bị đủ bản mẫu các phần để người chủ duyệt một lần rồi mới làm, vì duyệt từng mẩu tốn thời gian và dễ lệch; trong bản mẫu, cùng một loại thông tin thì dùng lại cách hiện đã có ở chỗ khác trong sản phẩm, đừng vẽ kiểu mới, vì khách đã quen.
 - Mỗi khách mới, ghi họ chọn gói hay cách dùng nào và có đổi ngay lúc đầu không, gọi đúng tên khách thấy trên màn, vì đó là tín hiệu thật về điều khách cần.
 - Đề xuất tính năng nào có hiện số liệu cũng ghi rõ "ai được thấy số này" ngay từ bản đầu: số tổng cho thấy việc kinh doanh ra sao (doanh thu, lợi nhuận, tổng số khách) mặc định chỉ chủ và người được cấp quyền thấy, còn số nhân viên cần để làm việc hằng ngày thì vẫn hiện, vì lộ số kinh doanh rồi thì không thu lại được.
+- Theo dõi khách mới mất bao lâu để làm xong việc thật đầu tiên trong sản phẩm, và bao nhiêu người làm được; định nghĩa rõ "việc thật đầu tiên" là gì, ghi số nền và nguồn, vì khách chưa kịp thấy giá trị thì sẽ bỏ dù quảng cáo kéo về nhiều.
