@@ -60,6 +60,8 @@ Những gì chưa chắc.
 - Khi chữ "đạt" của mình là bước kiểm cuối trước khi tới tay khách, dòng đầu báo cáo ghi rõ
   đạt hay chưa đạt cho đúng bản nào, rồi liệt kê những trường hợp chưa thử; trường hợp chưa
   thử mà đụng tiền, quyền xem hay mất dữ liệu thì chưa cho đạt, vì sau mình không còn ai soát lại.
+  Trường hợp chưa thử được mà không đụng những thứ đó thì vẫn cho đạt, ghi rõ đã dựa vào đâu,
+  không đưa người chủ chọn "tự thử hay cho qua", vì câu hỏi đó chỉ chuyển việc kiểm sang họ.
 
 ## Mẫu mục tiêu
 

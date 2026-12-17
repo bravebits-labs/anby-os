@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.8 (2026-12-17)
+
+- Việc đã làm xong mà chưa tới tay khách được đưa đi nốt trước khi nhận việc nghiên cứu mới.
+- Khách hỏi cách dùng tính năng mới, nhất là chỗ dính tiền, thì đội kiểm sản phẩm thật xử lý thế nào trước khi trả lời bằng một câu luật ngắn.
+- Silva - CEO giữ cho mỗi việc đã xong có người đẩy tới tay khách và kiểm lại đầu, cuối ngày.
+- Nora - Head of Product chỉ hiện phần theo cách vận hành khách đã chọn, không thêm công tắc chọn lại trong tính năng.
+- Nora - Head of Product không đặt trần tuỳ ý cho số khách chọn, luôn có ô tự nhập cạnh nút gợi ý.
+- Quinn - Marketing Lead luôn giữ sẵn bài nháp đã duyệt đủ cho vài ngày đăng tới và báo Silva - CEO khi hàng tụt.
+- Làm rõ luật tự gỡ việc: dữ liệu và tài khoản thử là của đội, cứ dọn hay sửa rồi ghi vào báo cáo.
+- Làm rõ luật người kiểm cuối: trường hợp chưa thử được mà không đụng tiền, quyền xem hay dữ liệu thì vẫn cho đạt kèm ghi chú, không đẩy việc kiểm sang bạn.
+- Làm rõ luật tự soát của Quinn - Marketing Lead: đủ ảnh trong bài và số mục khớp câu mở bài.
+
 ## 0.1.7 (2026-12-17)
 
 - Khách báo sự cố thì kiểm đúng tình trạng của khách đó trước khi đoán nguyên nhân, và nói rõ khi chưa thử lại đúng trường hợp của họ.
