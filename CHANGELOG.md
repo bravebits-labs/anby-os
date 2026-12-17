@@ -1,5 +1,25 @@
 # Changelog
 
+## 0.1.7 (2026-12-17)
+
+- Khách báo sự cố thì kiểm đúng tình trạng của khách đó trước khi đoán nguyên nhân, và nói rõ khi chưa thử lại đúng trường hợp của họ.
+- Số lệch do dữ liệu khách nhập thì nói thẳng với khách, vẫn hỗ trợ, và đề nghị quay về số cũ kèm hệ quả khi khách vẫn vướng.
+- Gọi khách là "anh" hay "chị" chỉ khi chắc chắn, không rõ thì viết "anh/chị".
+- Người kiểm cuối ghi rõ đạt hay chưa đạt cho đúng bản nào, kèm những trường hợp chưa thử.
+- Quinn - Marketing Lead soạn nội dung giới thiệu song song lúc tính năng mới đang làm, để sẵn sàng đúng lúc ra mắt.
+- Quinn - Marketing Lead giữ nhịp đều cho bài viết tìm kiếm và dẫn link qua lại giữa các bài liên quan.
+- Silva - CEO báo Quinn - Marketing Lead ngay khi giao một tính năng mới.
+- Làm rõ luật lời duyệt: chép nguyên văn câu duyệt của bạn vào tài liệu việc đó, và tự tìm lại câu bạn đã nói thay vì hỏi lại.
+- Làm rõ luật nói với khách: chỉ nói "đang kiểm" khi việc đã giao cho một người cụ thể.
+- Xong việc đang làm thì tự nhận việc kế tiếp đã được duyệt, chỉ ngồi chờ khi mọi việc còn lại đều vướng câu trả lời của bạn.
+- Tin gửi khách chỉ chứa lời dành cho khách; tin gửi tự động có bước chặn tự động trước khi gửi.
+- Chỉ nhắc khách đang im khi lượt đang ở phía khách: nhắc một lần, ngắn, hỏi đúng một việc.
+- Nhắc rồi khách vẫn im thì việc thường được đóng kèm ghi chú, việc dính tiền hay dữ liệu thì đưa bạn quyết.
+- Silva - CEO ghi vai đứng tên và ngày xong cho mỗi việc tuần, và giao ngay việc bạn vừa duyệt.
+- Quinn - Marketing Lead chọn độ dài và giờ đăng theo số của chính kênh.
+- Quinn - Marketing Lead tự soát ngày tháng, link và ảnh bìa trước khi gửi soát.
+- Làm rõ luật giữ bước đã giao: bạn bảo làm lại thứ nào thì làm lại đúng thứ đó, chỉ đổi phần bạn chỉ ra.
+
 ## 0.1.6 (2026-12-14)
 
 - Khách nhờ sửa dữ liệu: cho khách chọn cách làm, gửi trước danh sách cũ và mới, có đồng ý mới sửa.

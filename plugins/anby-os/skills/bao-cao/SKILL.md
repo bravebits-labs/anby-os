@@ -57,6 +57,9 @@ Những gì chưa chắc.
   vì sao, vì số không giả khiến người chủ bỏ nhầm thứ đang có ích.
 - Đề xuất thay đổi ghi đủ: ở đâu, hiện tại, đổi thành gì, vì sao (kèm số), tốn thêm bao
   nhiêu, đo bằng gì và sau bao lâu. Ít thay đổi một lúc, để còn đọc được kết quả.
+- Khi chữ "đạt" của mình là bước kiểm cuối trước khi tới tay khách, dòng đầu báo cáo ghi rõ
+  đạt hay chưa đạt cho đúng bản nào, rồi liệt kê những trường hợp chưa thử; trường hợp chưa
+  thử mà đụng tiền, quyền xem hay mất dữ liệu thì chưa cho đạt, vì sau mình không còn ai soát lại.
 
 ## Mẫu mục tiêu
 
