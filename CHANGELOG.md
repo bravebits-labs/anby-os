@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.9 (2026-12-18)
+
+- Việc chạy theo lịch mà hỏng thì đội báo bạn ngay câu đầu, kèm việc bạn cần làm để gỡ.
+- Silva - CEO hỏi riêng bạn về bước tốn tiền, cần người ngoài hay cần bạn tự làm, không gói chung vào một lời duyệt.
+- Nora - Head of Product nêu rõ rủi ro kèm cách giảm ngay trong cách làm, và để bạn quyết có hỏi chuyên gia bên ngoài hay không.
+- Quinn - Marketing Lead xếp lịch mỗi lượt một bài trên một kênh, không đăng dồn.
+- Làm rõ luật ước lượng: xem giờ hiện tại trước khi hẹn giờ xong.
+- Làm rõ luật nhận việc kế tiếp: xong một việc thì mở việc tiếp ngay trong lượt đó.
+- Làm rõ luật ảnh và video: câu nói sản phẩm làm được gì phải đi kèm hình sản phẩm thật.
+- Làm rõ luật trang chính sách: câu về sao lưu, khôi phục, xoá dữ liệu phải được người làm ra sản phẩm xác nhận, chưa có thì bỏ.
+
 ## 0.1.8 (2026-12-17)
 
 - Việc đã làm xong mà chưa tới tay khách được đưa đi nốt trước khi nhận việc nghiên cứu mới.
