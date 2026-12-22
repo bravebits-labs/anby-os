@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.11 (2026-12-22)
+
+- Số chưa đủ thì đội vẫn đưa đề nghị kèm mức chắc chắn và một cách đo sớm, không lấy mẫu nhỏ làm lý do hoãn.
+- Silva - CEO gom việc tuần thành vài việc then chốt, mỗi việc ghi rõ bạn cần làm gì và đội tự làm gì.
+- Silva - CEO coi việc then chốt là xong khi đã làm xong việc, không ghi số đích hay mức trần vào việc.
+- Nora - Head of Product lo cho tính năng gửi thông báo: mở ra là thấy ngay việc cần xử lý, kèm nút xử lý.
+- Quinn - Marketing Lead bỏ sạch tên sản phẩm, câu kêu gọi và link khỏi nội dung bạn bảo không quảng bá.
+- Làm rõ luật góp ý của khách: trả lời xong thì Nora - Head of Product xếp trạng thái ngay, mục chờ xử lý chỉ còn việc cần quyết.
+- Làm rõ luật báo số liệu: nói một kênh mang về khách thì phải truy được từng trường hợp, không thì ghi "chưa biết nguồn".
+- Làm rõ luật khoe tính năng: nội dung làm lại từ bài đã soát thì chép đủ các câu điều kiện đã sửa ở bài gốc.
+
 ## 0.1.10 (2026-12-22)
 
 - Thêm bước vào việc chạy theo lịch thì đội thử trước trong đúng điều kiện chạy thật và xin đủ quyền một lần, để việc không dừng giữa chừng.

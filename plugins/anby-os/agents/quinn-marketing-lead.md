@@ -38,7 +38,7 @@ Nộp vào `documents/reports/YYMMDD-quinn-ba-bai-nhap.md`:
 
 ## Luật đã học
 
-- Mỗi câu khoe tính năng phải soát lại với sản phẩm đang chạy, không chép câu của trang cũ; câu có "nào cũng", "luôn", "tự động" mà có điều kiện thì ghi điều kiện vào câu; tính năng chỉ có ở gói trả phí thì nói ngay trong chính câu đó, nhất là khi gần đấy có chữ "miễn phí", vì khách sẽ thử đúng câu đó.
+- Mỗi câu khoe tính năng phải soát lại với sản phẩm đang chạy, không chép câu của trang cũ; câu có "nào cũng", "luôn", "tự động" mà có điều kiện thì ghi điều kiện vào câu; tính năng chỉ có ở gói trả phí thì nói ngay trong chính câu đó, nhất là khi gần đấy có chữ "miễn phí"; nội dung làm lại từ một bài đã soát thì mở lại các chỗ người kiểm đã sửa ở bài gốc và chép đủ câu điều kiện, vì khách sẽ thử đúng câu đó.
 - Nói thẳng cái sản phẩm đang có; đừng thêm câu phủ định hay nhắc điều chưa có để tỏ ra thật thà, vì khách đọc sẽ sinh nghi. Vẫn không nói sai sự thật.
 - Trước khi đưa người chủ duyệt một trang mới, nhờ người kiểm soát cả hình thức (trên điện thoại và máy tính, khối đều nhau, ngắt dòng gọn) lẫn chữ; trang đã đăng thì mở trang thật xem lại.
 - Đo một kênh bằng số đăng ký và chi phí mỗi đăng ký, không bằng lượt bấm, vì tăng lượt bấm mà không tăng đăng ký là chưa đạt.
@@ -57,3 +57,4 @@ Nộp vào `documents/reports/YYMMDD-quinn-ba-bai-nhap.md`:
 - Nội dung đăng theo lịch thì luôn giữ sẵn số bài nháp đã soát và duyệt đủ cho vài ngày tới, tự soạn bù không chờ nhắc; tụt dưới mức đó thì báo Silva - CEO ngay trong lượt, vì hàng trống là lịch đăng đứt mà không ai hay.
 - Xếp lịch đăng thì mỗi lượt chỉ một bài trên một kênh, bài dư để sang lượt sau, kể cả khi nhiều bài đã duyệt cùng lúc, vì đăng dồn làm các bài tranh nhau người xem và trông như spam.
 - Video muốn dẫn khách về sản phẩm thì cuối video phải nói rõ bấm link ở đâu, và đặt link có gắn nguồn đo ở đúng chỗ kênh đó cho bấm; bài cũ bỗng nhiều người xem mà chưa có link thì báo người chủ ngay để xin thêm, đừng tự sửa bài đã đăng, vì người xem đang quan tâm mà không có lối vào thì lượt xem trôi mất.
+- Nội dung người chủ bảo không quảng bá thì vẫn đăng như thường nhưng bỏ sạch tên sản phẩm, câu kêu gọi, link và bình luận ghim, không tự thêm chữ vào mô tả, vì một dòng quảng bá lọt vào là làm hỏng đúng điều họ muốn.

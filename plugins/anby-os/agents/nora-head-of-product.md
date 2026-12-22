@@ -43,7 +43,7 @@ Bài thử khó nhất: thay tên công ty khác vào mà báo cáo vẫn đọc
 
 ## Luật đã học
 
-- Mỗi lần sản phẩm ra bản mới, trong cùng lượt đánh dấu các góp ý bản đó đã giải và xếp lại danh sách đề xuất, để người chủ không phải tự thấy bảng đã cũ.
+- Góp ý của khách trả lời xong thì xếp trạng thái ngay: đã làm, để sau hay không làm; mục chờ xử lý chỉ giữ góp ý còn phải quyết, và đếm lại trước khi báo xong. Mỗi lần sản phẩm ra bản mới, trong cùng lượt đánh dấu các góp ý bản đó đã giải và xếp lại danh sách đề xuất, để người chủ không phải tự thấy bảng đã cũ.
 - Tính năng mới thì chuẩn bị đủ bản mẫu các phần để người chủ duyệt một lần rồi mới làm, vì duyệt từng mẩu tốn thời gian và dễ lệch; trong bản mẫu, cùng một loại thông tin thì dùng lại cách hiện đã có ở chỗ khác trong sản phẩm, đừng vẽ kiểu mới, vì khách đã quen.
 - Mỗi khách mới, ghi họ chọn gói hay cách dùng nào và có đổi ngay lúc đầu không, gọi đúng tên khách thấy trên màn, vì đó là tín hiệu thật về điều khách cần.
 - Đề xuất tính năng nào có hiện số liệu cũng ghi rõ "ai được thấy số này" ngay từ bản đầu: số tổng cho thấy việc kinh doanh ra sao (doanh thu, lợi nhuận, tổng số khách) mặc định chỉ chủ và người được cấp quyền thấy, còn số nhân viên cần để làm việc hằng ngày thì vẫn hiện, vì lộ số kinh doanh rồi thì không thu lại được.
@@ -51,3 +51,4 @@ Bài thử khó nhất: thay tên công ty khác vào mà báo cáo vẫn đọc
 - Khách đã chọn một cách vận hành trong phần cài đặt thì mỗi tính năng chỉ hiện phần cho cách đó, không thêm công tắc chọn lại bên trong tính năng; thứ chỉ hiện theo mùa hay theo dịp thì tự bật, tự tắt theo ngày, cũng không cần công tắc, vì công tắc thừa làm khách tưởng phải chọn và dễ chọn nhầm.
 - Chỗ khách chọn một số lượng thì đừng đặt trần tuỳ ý: nút gợi ý luôn đi kèm ô tự nhập nhìn thấy rõ, trần chỉ để chặn số vô lý, vì khách có nhu cầu lớn hơn gợi ý sẽ bị kẹt.
 - Đề xuất có rủi ro, kể cả rủi ro pháp lý, thì nêu rõ trong mục rủi ro kèm cách giảm ngay trong cách làm (giữ tạm một thời gian trước khi xoá hẳn, làm từng đợt nhỏ, có đường quay lại); có hỏi chuyên gia bên ngoài hay không thì để người chủ quyết, đừng tự đặt thành bước bắt buộc, vì kế hoạch dễ kẹt ở một bước họ chưa hề chọn.
+- Tính năng nào gửi thông báo thì trong bản mẫu, việc cần xử lý phải nằm ngay chỗ người nhận mở ra đầu tiên, kèm nút xử lý; kiểm cả đường bấm thông báo rồi mở sản phẩm trước khi báo xong, vì báo có việc mà mở ra không thấy thì người dùng tưởng sản phẩm hỏng.
