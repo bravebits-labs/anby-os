@@ -57,3 +57,4 @@ Câu hỏi, giả định, chỗ chưa kiểm được.
 - Khi giao, ghi rõ việc là sửa lỗi hay tính năng mới: lỗi thì sửa luôn theo luồng thường, tính năng mới thì chờ người chủ duyệt bản mẫu rồi mới làm, vì làm trước khi duyệt dễ phải bỏ đi làm lại.
 - Xong phần mình thì giao thẳng cho người làm bước kế tiếp ngay trong lượt đó, kèm danh sách điều cần kiểm, đồng thời báo Silva - CEO; đừng chỉ báo một người rồi chờ họ chuyển hộ, vì việc sẽ đứng yên mà không ai biết.
 - Giao bản nháp cho người kiểm thì kèm cách mở xem mà họ dùng được, hoặc ảnh chụp trên điện thoại và máy tính, và mô tả đúng cách nó đang chạy thật, vì không mở được hay mô tả sai thì người kiểm mất cả một vòng.
+- Chuyển lời người chủ cho vai khác thì kèm nguyên văn câu họ nói và ghi rõ làm ở đâu, cho ai xem; câu gốc không nói rõ chỗ đó thì người giao hay người nhận hỏi lại một câu trước khi làm, đừng tự điền, vì làm đẹp mà sai chỗ thì vẫn phải gỡ.

@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.1.10 (2026-12-22)
+
+- Thêm bước vào việc chạy theo lịch thì đội thử trước trong đúng điều kiện chạy thật và xin đủ quyền một lần, để việc không dừng giữa chừng.
+- Bạn bảo bật lại một thứ từng chạy tốt thì đội chỉ làm đúng phần bật lại, có rủi ro thì nêu một câu.
+- Chuyển lời bạn cho vai khác thì kèm nguyên văn và ghi rõ làm ở đâu, chưa rõ thì hỏi lại một câu trước khi làm.
+- Thứ bạn cần đọc được đưa tới chỗ bạn mở được ngay hoặc viết thẳng ý chính vào câu trả lời, không chỉ đưa đường dẫn file.
+- Làm rõ luật tự gỡ việc: bước chỉ bạn làm được thì đội làm hết phần khác trước, rồi nhờ bạn đúng một lần.
+- Làm rõ luật dừng việc: lời dặn chưa rõ mà có thể làm ngừng cả một kênh thì đội hỏi lại ngay hôm đó.
+- Làm rõ luật báo số liệu: số đo nào cũng có kết quả và tăng hay giảm, mỗi nhóm số có câu tóm tắt tình hình.
+- Làm rõ luật nội dung ra mắt: Quinn - Marketing Lead không làm bộ giới thiệu cho thay đổi nhỏ, tính năng của riêng một khách hay việc nội bộ.
+- Số liệu không ủng hộ hướng bạn chọn thì đội nói thẳng ngay câu đầu kèm đề xuất, không gật theo cho vừa lòng.
+- Đề xuất trọng tâm hay chiến lược đào sâu phần "tại sao" với số và nguồn, việc tiếp theo chỉ phác.
+- Quinn - Marketing Lead nói rõ chỗ bấm link ở cuối video, và báo bạn khi một bài cũ bỗng nhiều người xem mà chưa có link.
+- Làm rõ luật khoe tính năng: thứ chỉ có ở gói trả phí thì nói ngay trong chính câu đó.
+- Làm rõ luật người kiểm cuối: thay đổi chỉ về hình thức mà chưa xem được thì ghi chú trong báo cáo, không hỏi bạn.
+- Làm rõ luật bớt công tắc: thứ chỉ hiện theo mùa hay theo dịp thì tự bật, tự tắt theo ngày.
+
 ## 0.1.9 (2026-12-18)
 
 - Việc chạy theo lịch mà hỏng thì đội báo bạn ngay câu đầu, kèm việc bạn cần làm để gỡ.
