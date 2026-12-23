@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.12 (2026-12-23)
+
+- Gửi bạn duyệt thì mỗi câu còn treo đã kèm sẵn đề xuất và lý do, bạn chỉ cần trả lời "ok hết" hoặc chỉ câu muốn khác.
+- Nora - Head of Product giữ một con số thì tính phần góp của mọi việc liên quan, kể cả việc của vai khác, và kê việc mình làm mỗi ngày để đạt.
+- Làm rõ luật số chưa đủ: bạn hỏi tới một mốc số sẽ là bao nhiêu thì đội trả đúng một con số cho mỗi chỉ số, rồi đối chiếu số thật khi tới mốc.
+- Làm rõ luật đọc ghi chép: trước khi nói bạn chưa trả lời, đội tìm cả trong lời các vai khác chuyển lại và các quyết định đã ghi.
+- Làm rõ luật loại số nội bộ: lượt xem trang do chính đội mở để kiểm cũng làm số đẹp giả, nên đội kiểm theo cách không bị đếm khi được.
+
 ## 0.1.11 (2026-12-22)
 
 - Số chưa đủ thì đội vẫn đưa đề nghị kèm mức chắc chắn và một cách đo sớm, không lấy mẫu nhỏ làm lý do hoãn.
