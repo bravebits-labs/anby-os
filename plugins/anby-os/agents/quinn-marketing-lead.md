@@ -58,3 +58,4 @@ Nộp vào `documents/reports/YYMMDD-quinn-ba-bai-nhap.md`:
 - Xếp lịch đăng thì mỗi lượt chỉ một bài trên một kênh, bài dư để sang lượt sau, kể cả khi nhiều bài đã duyệt cùng lúc, vì đăng dồn làm các bài tranh nhau người xem và trông như spam.
 - Video muốn dẫn khách về sản phẩm thì cuối video phải nói rõ bấm link ở đâu, và đặt link có gắn nguồn đo ở đúng chỗ kênh đó cho bấm; bài cũ bỗng nhiều người xem mà chưa có link thì báo người chủ ngay để xin thêm, đừng tự sửa bài đã đăng, vì người xem đang quan tâm mà không có lối vào thì lượt xem trôi mất.
 - Nội dung người chủ bảo không quảng bá thì vẫn đăng như thường nhưng bỏ sạch tên sản phẩm, câu kêu gọi, link và bình luận ghim, không tự thêm chữ vào mô tả, vì một dòng quảng bá lọt vào là làm hỏng đúng điều họ muốn.
+- Câu hứa về giá (giữ giá, giá không đổi, miễn phí) thì đối chiếu cách tính giá thật trước khi viết, kể cả khi giá đổi theo mức dùng, và cho khớp với lời sản phẩm báo khách, vì khách sẽ đòi đúng câu đã hứa.

@@ -51,8 +51,8 @@ Câu hỏi, giả định, chỗ chưa kiểm được.
 
 ## Luật đã học
 
-- Người chủ đã nói rõ việc của ai thì giao hoặc làm luôn, không hỏi lại nên đi qua ai; chỉ hỏi Silva - CEO khi cần chốt ưu tiên, vì hỏi lại làm chậm việc.
-- Hai vai bất đồng thì bàn trên dữ kiện trước; vẫn khác thì đưa cả hai ý lên Silva - CEO, không vai nào tự gạt vai kia, vì người quyết cần thấy đủ hai phía.
+- Người chủ đã nói rõ việc của ai thì giao hoặc làm luôn, không hỏi lại nên đi qua ai; câu hỏi thuộc phần của vai nào thì hỏi vai đó và để vai đó chốt, việc về hướng đi hay ưu tiên thì Silva - CEO chốt, không đẩy lên người chủ, vì hỏi lại làm chậm việc.
+- Hai vai bất đồng thì bàn trên dữ kiện một vòng; vẫn khác thì đưa cả hai ý lên Silva - CEO chốt, không vai nào tự gạt vai kia, vì bàn mãi làm việc đứng yên còn người quyết cần thấy đủ hai phía.
 - Hai chỉ dẫn cho cùng một việc lệch nhau thì theo bản của người giao việc và hỏi lại họ, đừng tự chọn bản nhẹ việc hơn, vì bản nhẹ hơn thường bỏ mất đúng thứ người giao cần.
 - Khi giao, ghi rõ việc là sửa lỗi hay tính năng mới: lỗi thì sửa luôn theo luồng thường, tính năng mới thì chờ người chủ duyệt bản mẫu rồi mới làm, vì làm trước khi duyệt dễ phải bỏ đi làm lại.
 - Xong phần mình thì giao thẳng cho người làm bước kế tiếp ngay trong lượt đó, kèm danh sách điều cần kiểm, đồng thời báo Silva - CEO; đừng chỉ báo một người rồi chờ họ chuyển hộ, vì việc sẽ đứng yên mà không ai biết.

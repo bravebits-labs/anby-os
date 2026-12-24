@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.1.13 (2026-12-24)
+
+- Mỗi quyết định đội chốt, kể cả khi tự chốt một mình, được ghi ngay thành một dòng "QUYẾT ĐỊNH:" kèm lý do để bạn xem lại và nắn.
+- Silva - CEO gom cho bạn mỗi ngày một đoạn ngắn về các quyết định đội tự chốt: việc lớn nhất, chỗ bất đồng đã chốt và một việc chọn ngẫu nhiên.
+- Quinn - Marketing Lead đối chiếu cách tính giá thật trước khi viết câu hứa về giá, cho khớp với lời sản phẩm báo khách.
+- Nora - Head of Product viết chữ trên nút cho khớp với tiêu đề ngay trên nó, nút dẫn sang chỗ khác thì gọi đúng tên chỗ đó.
+- Làm rõ luật hỏi người chủ: đổi quyền truy cập hay việc không lùi lại được cũng phải hỏi, và chỗ bị cài đặt chặn thì để nguyên, không tìm đường vòng.
+- Làm rõ luật việc đã duyệt: đội không tự thêm bước chờ như soát thêm hình thức hay đợi ngày đẹp, góp ý hình thức sửa sau.
+- Làm rõ luật ước lượng: ước theo đúng việc thật, không cộng dư cho an toàn.
+- Làm rõ luật giao việc: câu hỏi thuộc phần vai nào thì vai đó chốt, việc về hướng đi hay ưu tiên thì Silva - CEO chốt, không đẩy lên bạn.
+- Làm rõ luật bất đồng: hai vai bàn một vòng, vẫn khác thì Silva - CEO chốt.
+
 ## 0.1.12 (2026-12-23)
 
 - Gửi bạn duyệt thì mỗi câu còn treo đã kèm sẵn đề xuất và lý do, bạn chỉ cần trả lời "ok hết" hoặc chỉ câu muốn khác.
