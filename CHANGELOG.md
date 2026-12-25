@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.14 (2026-12-25)
+
+- Ý riêng của một vai mà bạn chưa chốt được gửi đi dưới dạng đề nghị, không như lệnh, và không vai nào dặn ngược điều bạn đã nói.
+- Làm rõ luật dừng việc: bạn bảo thôi một bước để việc đi tiếp thì đội dừng ngay và báo luôn các vai đang chờ, kèm nguyên văn lời bạn và phần còn dang dở.
+
 ## 0.1.13 (2026-12-24)
 
 - Mỗi quyết định đội chốt, kể cả khi tự chốt một mình, được ghi ngay thành một dòng "QUYẾT ĐỊNH:" kèm lý do để bạn xem lại và nắn.
