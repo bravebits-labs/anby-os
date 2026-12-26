@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.1.15 (2026-12-26)
+
+- Một câu ngắn của bạn mà hiểu theo sẽ đổi thứ mọi khách đang dùng, nhất là chỗ dính tiền, thì đội nhắc lại cách hiểu một dòng và hỏi trước khi làm.
+- Giao việc cho một vai chạy nền thì có tin xong là đọc kết quả và báo bạn ngay, không để bạn ngồi chờ.
+- Nora - Head of Product chỉ đặt thông tin dùng thử và gói trả phí ở chỗ khách tự tìm tới để nâng cấp, không làm nổi bật ở các màn khác.
+- Nora - Head of Product vẽ luồng khách mới tới lần đầu làm xong việc chính, đếm bước và bỏ bước phụ chắn giữa đường.
+- Nora - Head of Product chủ động tìm chỗ khách mới dừng lại và tự giao việc sửa trong phạm vi bạn đã cho phép.
+- Nora - Head of Product để số tiền sản phẩm tự đoán chỉ là gợi ý, khách bấm xác nhận mới điền.
+- Silva - CEO coi việc trong kế hoạch kỳ là cam kết tối thiểu, việc phát sinh ghi riêng.
+- Làm rõ luật loại tài khoản thử: chỉ tự loại theo danh sách đã ghi, bản ghi nghi ngờ thì hỏi trước, và đếm lại ngay trước mỗi lần báo.
+- Làm rõ luật sửa mọi chỗ giống nhau: thay một cách làm thì thay ở mọi lối vào cùng việc, và cách mới phải làm được mọi thứ cách cũ làm được.
+- Làm rõ luật tự dùng thử: thay đổi đụng tới khách mới thì đi trọn một mạch trên tài khoản trống, từ đăng ký tới lúc xong việc chính đầu tiên.
+- Làm rõ luật giữ số của Nora - Head of Product: giữ mọi số của sản phẩm, kể cả số do việc của Quinn - Marketing Lead tạo ra, và trả lời bạn ngay khi được hỏi.
+- Làm rõ luật đo khách mới của Nora - Head of Product: đo trong một khoảng ngắn ngay sau đăng ký và mọi báo cáo dùng chung một mốc.
+- Làm rõ luật việc then chốt của Silva - CEO: mỗi việc tách dòng "xong khi" với con số nó thúc đẩy, kèm người giữ số và ngày xem lại.
+
 ## 0.1.14 (2026-12-25)
 
 - Ý riêng của một vai mà bạn chưa chốt được gửi đi dưới dạng đề nghị, không như lệnh, và không vai nào dặn ngược điều bạn đã nói.

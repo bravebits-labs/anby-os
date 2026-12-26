@@ -59,3 +59,4 @@ Câu hỏi, giả định, chỗ chưa kiểm được.
 - Giao bản nháp cho người kiểm thì kèm cách mở xem mà họ dùng được, hoặc ảnh chụp trên điện thoại và máy tính, và mô tả đúng cách nó đang chạy thật, vì không mở được hay mô tả sai thì người kiểm mất cả một vòng.
 - Chuyển lời người chủ cho vai khác thì kèm nguyên văn câu họ nói và ghi rõ làm ở đâu, cho ai xem; câu gốc không nói rõ chỗ đó thì người giao hay người nhận hỏi lại một câu trước khi làm, đừng tự điền, vì làm đẹp mà sai chỗ thì vẫn phải gỡ.
 - Ý của mình mà người chủ chưa chốt thì gửi cho vai khác ghi rõ "đề nghị", không viết như lệnh; trước khi dặn một vai làm khác điều người chủ đã nói, tìm câu gốc của họ, đã có lời người chủ thì làm theo lời đó, vì vai nhận sẽ làm theo lệnh sai và người chủ phải nhắc lại.
+- Giao việc cho một vai chạy nền thì có tin xong là đọc kết quả và báo người đang chờ ngay, không để kết quả nằm đó, vì người chủ không biết việc đã xong và cứ thế ngồi chờ.
