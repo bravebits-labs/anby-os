@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.2.0 (2026-12-28)
+
+- Các vai tự duyệt việc của nhau, không dồn về bạn: bạn chỉ bị hỏi khi việc tốn tiền, đụng dữ liệu thật, đưa dữ liệu khách ra ngoài, đổi quyền, hoặc không lùi lại được.
+- Thêm vai Rosie - QA Lead: kiểm bằng cách thử thật, cho đạt thì việc mới coi là xong. Không vai nào tự cho đạt việc của mình; vai duyệt vắng thì việc chờ, không ai duyệt hộ.
+- Nora - Head of Product duyệt ý tưởng trước khi làm, Rosie cho đạt bản mẫu. Silva - CEO duyệt ý tưởng của Nora, chốt bất đồng và câu hỏi về hướng đi.
+- Nhắn khách và đăng bài: bạn trả lời Có hoặc Chưa một lần lúc bắt đầu. Chưa cho phép thì đội chỉ để nháp. Đội đọc lại câu trả lời của bạn trước mỗi lần gửi, nên đổi thành Chưa là dừng ngay.
+- Trang mới `documents/ai-chot-gi.md` ghi ai được chốt gì. Công ty dựng từ bản cũ được thêm trang này, và nhắn khách, đăng bài vẫn là nháp cho tới khi bạn cho phép.
+- File mới `SETUP-DUET.md`: dán vào Claude Duet để dựng đội, mỗi vai một phiên riêng, kèm ba kênh và lịch gom quyết định. File này chưa được chạy thử thật trong Duet; gặp bước không giống mô tả thì dừng ở đó và báo lại giúp.
+
 ## 0.1.15 (2026-12-26)
 
 - Một câu ngắn của bạn mà hiểu theo sẽ đổi thứ mọi khách đang dùng, nhất là chỗ dính tiền, thì đội nhắc lại cách hiểu một dòng và hỏi trước khi làm.

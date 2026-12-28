@@ -14,7 +14,8 @@ description: CHỈ dùng khi thư mục làm việc là thư mục công ty Anby
 
 | Thư mục / file | Để gì |
 |---|---|
-| `cong-ty.md` | Hồ sơ công ty. Silva viết, mọi vai đọc |
+| `cong-ty.md` | Hồ sơ công ty, và người chủ đã cho phép gì. Silva viết, mọi vai đọc |
+| `ai-chot-gi.md` | Ai được chốt việc gì, việc nào phải hỏi người chủ |
 | `muc-tieu-thang.md` | KPI tháng và việc tuần. Silva giữ |
 | `vai/` | Việc của từng vai ở công ty này, kèm bài học (Kaizen) |
 | `handoffs/` | Việc chuyển từ vai này sang vai khác |
@@ -33,7 +34,11 @@ Tên file: `YYMMDD-<mo-ta-ngan>.md`, chữ thường, gạch nối. Tên nói đ
 2–3 dòng. Điều quan trọng nhất.
 
 ## Cần bạn quyết
-Tối đa 3 việc, mỗi việc kèm đề xuất.
+Chỉ việc nằm trong mục "Phải hỏi người chủ" của `ai-chot-gi.md`. Tối đa 3, mỗi việc kèm đề xuất.
+Không có thì ghi "Không có".
+
+## Đội đã chốt
+Các dòng QUYẾT ĐỊNH trong việc này, ai chốt.
 
 ## Chi tiết
 Phần còn lại. Số liệu nào cũng ghi nguồn (link, hoặc "theo lời chủ").

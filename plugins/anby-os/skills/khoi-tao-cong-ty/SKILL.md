@@ -39,11 +39,14 @@ Câu nào có link thì tự mở link mà đọc, đừng bắt người dùng 
 7. Con số quan trọng nhất tháng này là gì, hiện đang bao nhiêu?
 8. Tuần này việc gì đang vướng hoặc tốn thời gian nhất?
 9. Bạn làm một mình hay có người giúp? Mỗi tuần dành bao nhiêu giờ cho sản phẩm này?
-10. Agent **không được** làm gì (nhắn khách, đăng bài, tiêu tiền…)? Bạn muốn báo cáo
-    ngắn hay chi tiết, tiếng Việt hay tiếng Anh?
+10. Ba ý ngắn: (a) Đội có được tự **nhắn khách** không, qua kênh nào? (b) Đội có được tự
+    **đăng bài công khai** không, ở kênh nào? Trả lời Có hoặc Chưa cho từng ý. (c) Báo cáo
+    ngắn hay chi tiết, tiếng Việt hay tiếng Anh? Còn việc gì agent không được làm thì nói luôn.
 
-Câu 10 bắt buộc. Họ bỏ qua thì dùng mặc định và nói rõ: **không gửi, không đăng,
-không tiêu gì; chỉ soạn nháp.**
+Câu 10 bắt buộc. Trước khi họ trả lời, nói một câu: "Có" nghĩa là Rosie - QA Lead kiểm đạt
+thì đội gửi hay đăng luôn, không hỏi lại từng lần; đổi ý lúc nào cũng được. Họ bỏ qua, trả
+lời lửng hay chỉ nói "tuỳ" thì tính là **Chưa**, và nói rõ: **đội chỉ soạn nháp.** Tiêu tiền,
+việc không lùi lại được và quyền nguy hiểm thì luôn hỏi, không đưa vào câu này.
 
 **Không bịa số.** Thứ người dùng không nói thì ghi `chưa có`. Đừng điền con số "hợp
 lý" thay họ.
@@ -55,14 +58,20 @@ Viết bằng ngôn ngữ và độ dài họ chọn ở câu 10.
 
 - `documents/cong-ty.md`: hồ sơ công ty. Các mục: Sản phẩm · Khách trả tiền và người
   dùng · Giai đoạn và số liệu (ghi "theo lời chủ, ngày …") · Cách bán · Link và sản phẩm dựng
-  bằng gì · Đối thủ và cách làm thay thế · Ai làm, bao nhiêu giờ mỗi tuần · **Việc agent không được làm** · Cách viết báo cáo.
+  bằng gì · Đối thủ và cách làm thay thế · Ai làm, bao nhiêu giờ mỗi tuần · **Người chủ đã cho phép** · **Việc agent không được làm** · Cách viết báo cáo.
+  Mục "Người chủ đã cho phép" có đúng hai dòng: `Nhắn khách: Có/Chưa · kênh … · ngày …` và
+  `Đăng bài công khai: Có/Chưa · kênh … · ngày …`. Ghi dưới đó: "Chỉ người chủ đổi hai dòng này.
+  Muốn dừng ngay thì sửa Có thành Chưa." Không tự thêm mục "Sự cố gấp"; mục đó chỉ có khi người
+  chủ cho phép sẵn.
 - `documents/muc-tieu-thang.md`: một KPI tháng (câu 7), theo mẫu Mục tiêu của skill
   `bao-cao`. Thêm mục "Tuần này" gồm 1–3 việc, ưu tiên gỡ điều ở câu 8. Câu 7 không
   có con số thì ghi "chưa có cách đo", và đặt việc chốt cách đo làm việc đầu tiên
   của tuần.
+- `documents/ai-chot-gi.md`: chép nguyên phần "Ai được chốt gì" của skill `giao-viec`. Không chép
+  hai dòng cho phép sang đây, để chỉ có một chỗ đúng.
 - `documents/README.md`: chép nguyên phần "Thư mục documents" của skill `bao-cao`.
-- `documents/vai/<vai>.md` cho cả ba vai: `silva-ceo.md`, `nora-head-of-product.md`,
-  `quinn-marketing-lead.md`. Mỗi file ghi việc của vai đó **ở công ty này** (2–4
+- `documents/vai/<vai>.md` cho cả bốn vai: `silva-ceo.md`, `nora-head-of-product.md`,
+  `quinn-marketing-lead.md`, `rosie-qa-lead.md`. Mỗi file ghi việc của vai đó **ở công ty này** (2–4
   dòng, lấy từ câu trả lời), cộng mục `## Kaizen` để trống. Agent của từng vai đọc
   file này mỗi lần làm việc.
 
@@ -77,11 +86,23 @@ Ngay sau khi viết file, giao việc cho **Nora - Head of Product** theo skill
   làm, theo đúng hướng dẫn trong định nghĩa vai Nora. Nội dung báo cáo không đổi.
 
 Song song, giao **Quinn - Marketing Lead** soạn 3 bài đăng nháp vào
-`documents/reports/YYMMDD-quinn-ba-bai-nhap.md`. Việc này không phải chờ, và không
-bao giờ đăng.
+`documents/reports/YYMMDD-quinn-ba-bai-nhap.md`. Việc này không phải chờ.
 
-Báo cáo của Nora xong thì nhắn người dùng **một dòng**: "Báo cáo đầu tiên đã có ở
+Cả hai việc xong thì **Rosie - QA Lead** kiểm: báo cáo của Nora có đúng về sản phẩm này và
+link nào cũng mở được, bài của Quinn không hứa điều sản phẩm chưa có.
+
+Báo cáo của Nora được Rosie cho đạt thì nhắn người dùng **một dòng**: "Báo cáo đầu tiên đã có ở
 `documents/reports/…`", kèm 3 việc nên làm tuần này, chép từ báo cáo.
+
+## Công ty dựng từ bản cũ
+
+Có `documents/cong-ty.md` nhưng thiếu `documents/ai-chot-gi.md` hoặc
+`documents/vai/rosie-qa-lead.md`, hoặc `documents/cong-ty.md` chưa có mục "Người chủ đã cho phép":
+thêm phần còn thiếu, không phỏng vấn lại, không sửa chữ người chủ đã viết.
+
+- Hai dòng "Người chủ đã cho phép" thêm vào `documents/cong-ty.md`, đều để **Chưa**, kể cả khi hồ sơ cũ viết gần giống cho phép.
+- Nói với người chủ một lần: đội giờ tự duyệt việc của nhau, nhắn khách và đăng bài vẫn là
+  nháp; muốn mở thì trả lời Có cho từng ý, kèm kênh.
 
 ## Luật
 
