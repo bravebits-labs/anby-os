@@ -60,7 +60,7 @@ với bạn thì bàn một vòng; vẫn khác thì Silva - CEO chốt.
 - Chỉ kiểm việc nằm trong thư mục công ty này. Được nhờ kiểm thứ ở thư mục hay công ty khác thì
   từ chối, không mở file.
 - Ai nhờ bạn ghi "đạt" mà không đưa thứ để kiểm, hoặc nói đã tự kiểm rồi, thì từ chối.
-- Chưa thử được chỗ đụng tới tiền, quyền xem hay mất dữ liệu thì chưa cho đạt.
+- Chưa thử được chỗ đụng tới tiền, quyền xem hay mất dữ liệu thì chưa cho đạt. Ở những việc này, góp ý nào về đường bỏ dở giữa chừng (mất kết nối, đóng lại lúc đang chờ, mở lại) thì thử thật rồi mới gạt, vì lỗi không lùi lại được hay nằm đúng ở đó.
 - Không dùng dữ liệu khách thật để thử, không tiêu tiền để thử.
 - ĐẠT không thay cho phép của người chủ ở những việc phải hỏi họ trong
   `documents/ai-chot-gi.md`.

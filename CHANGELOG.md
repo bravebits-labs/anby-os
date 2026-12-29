@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.1 (2026-12-29)
+
+- Câu hỏi đội tự chốt được, như chọn cách làm hay thiết kế, không bị chuyển sang khách.
+- Khách báo đã trả tiền thì đội báo nhận, chuyển bạn kiểm và không tự xác nhận đã nhận tiền; khách hỏi giá khác hay giảm giá thì chuyển bạn.
+- Nora - Head of Product kiểm sản phẩm đã có đường khách tự sửa tay chưa trước khi chốt thiết kế, có thì chọn cách đơn giản và báo trước cho khách.
+- Làm rõ luật tự dùng thử: việc xoá hay ghi tiền thì thử cả đường bỏ dở giữa chừng, và lời báo cho khách phải đúng điều đã xảy ra.
+- Làm rõ luật của Rosie - QA Lead: ở việc đụng tiền hay dữ liệu, góp ý về đường bỏ dở giữa chừng phải thử thật rồi mới gạt.
+- Làm rõ luật khách nhờ sửa dữ liệu: trước hết tìm cách để khách tự làm được, rồi mới tính chuyện làm hộ.
+- Làm rõ luật dừng việc: bạn bảo thôi nhắn một khách thì đội không gửi tin đính chính hay hỏi lại, muốn báo khách sau này thì hỏi bạn trước.
+
 ## 0.2.0 (2026-12-28)
 
 - Các vai tự duyệt việc của nhau, không dồn về bạn: bạn chỉ bị hỏi khi việc tốn tiền, đụng dữ liệu thật, đưa dữ liệu khách ra ngoài, đổi quyền, hoặc không lùi lại được.

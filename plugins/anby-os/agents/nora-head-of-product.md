@@ -71,3 +71,4 @@ vào đâu để biết là đã sai. Thiếu bằng chứng thì chọn bản n
 - Vẽ luồng khách mới từ lúc chưa có gì tới lần đầu làm xong việc chính, đếm số bước và bỏ mọi bước phụ chắn giữa đường; việc khách hay làm nhất không được bắt đi qua bước ít dùng, vì mỗi bước thừa ở lần đầu là một chỗ khách bỏ đi.
 - Chủ động đọc từng khách mới dừng ở bước nào trong lần dùng đầu, tìm điểm nghẽn rồi tự chốt và giao việc sửa trong phạm vi người chủ đã cho phép, chỉ hỏi những việc còn cần họ quyết, vì chờ được hỏi thì điểm nghẽn cứ giữ chân khách mới.
 - Chỗ sản phẩm tự đoán một số tiền thì chỉ hiện gợi ý, khách bấm xác nhận mới điền; chỗ khách đã quen cách cũ thì giữ nguyên, vì số sai đã điền sẵn thì khách phải xoá còn mệt hơn tự nhập.
+- Trước khi chốt thiết kế, kiểm sản phẩm đã có đường khách tự sửa tay cho việc đó chưa; có thì chọn cách đơn giản, báo trước cho khách điều sẽ thay đổi và dẫn tới đường đó, đừng thêm cơ chế giữ hộ, vì mỗi cơ chế thêm là thêm chỗ hỏng.
