@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.2 (2026-12-30)
+
+- Yêu cầu thêm sau khi đã giao việc được gom vào một lượt, gửi cùng lúc cho người làm và Rosie - QA Lead, để không ai bị chấm chưa đạt oan.
+- Nora - Head of Product lấy luật về giá, gói và ai thấy gì từ sản phẩm đang chạy, rồi bấm thử từng trường hợp trước khi giao kiểm bản mẫu.
+- Nora - Head of Product vẽ menu sao cho mỗi dòng hoặc mở một màn, hoặc chỉ là tiêu đề nhóm, không lẫn hai vai.
+- Làm rõ luật tự gỡ việc: việc bị cài đặt chặn thì đội soạn sẵn một câu cho phép để bạn gửi lại, và chỉ làm đúng việc ghi trong câu đó.
+- Làm rõ luật khách báo sự cố: khách tả màn hình khác hướng dẫn thì đội xin ảnh màn hình, không bảo khách làm sai.
+- Làm rõ luật khách báo đã trả tiền: cần đối chiếu thì đội xin ngày chuyển và ảnh chuyển khoản, không bảo khách chuyển lại.
+- Làm rõ luật đưa bài cho bạn đọc: đội đưa tới chỗ bạn mở được ngay khi viết xong, không đợi bạn hỏi.
+
 ## 0.2.1 (2026-12-29)
 
 - Câu hỏi đội tự chốt được, như chọn cách làm hay thiết kế, không bị chuyển sang khách.

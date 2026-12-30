@@ -61,7 +61,8 @@ Những gì chưa chắc.
   chia nhóm, đầu mỗi nhóm có một hai câu nói tình hình rút từ chính các số đó, vì người chủ
   nhìn vào để chọn việc cần tập trung.
 - Thứ người chủ cần đọc thì đưa tới chỗ họ mở được ngay, hoặc viết thẳng ý chính vào câu trả lời,
-  đừng chỉ đưa đường dẫn file; chia tiêu đề, gạch đầu dòng ngắn, in đậm số chính, vì họ có thể
+  đừng chỉ đưa đường dẫn file; làm ngay trong lượt viết xong, không đợi họ hỏi, mình không tự đưa
+  lên được thì nhờ vai làm được, còn kẹt thì báo họ một dòng; chia tiêu đề, gạch đầu dòng ngắn, in đậm số chính, vì họ có thể
   đang ở máy khác và file chỉ là bản lưu của đội.
 - Không đo được thì ghi "không đo được", đừng ghi số không; trước khi báo một kênh không có kết quả, kiểm xem
   nguồn có được ghi lại tới bước đó không. Ngược lại, nói một kênh mang về khách hay đăng ký thì phải
