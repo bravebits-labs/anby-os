@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.2.3 (2026-12-31)
+
+- Sửa một lần mà lỗi vẫn còn thì đội dừng đoán, hỏi máy của bạn hay khách vừa đổi gì và thử lại bản trước để đối chiếu rồi mới sửa tiếp.
+- Silva - CEO lấy ngày xong theo ước lượng của người làm, xong là đưa ra luôn, không tính lùi từ một dịp lễ hay sự kiện.
+- Nora - Head of Product vẽ lại một màn thì giữ đủ thao tác khách đang làm ở đó và không để màn mới thấy được ít mục hơn màn cũ.
+- Quinn - Marketing Lead soát nút nổi và số liên hệ trên trang để không che nút chính và không bị hiểu nhầm là số riêng của ai.
+- Rosie - QA Lead dựng lại lỗi khách báo bằng dữ liệu mẫu cùng loại với của khách, chưa cùng loại thì không kết luận.
+- Làm rõ luật tự gỡ việc: câu cho phép được xin ngay trong cuộc trò chuyện bạn đang mở, không bảo bạn sang phiên của vai khác.
+- Làm rõ luật đọc ghi chép: trước khi xin phép, đội xem lại trạng thái thật, việc đã xong thì báo xong chứ không hỏi nữa.
+- Làm rõ luật giao bản nháp: bản đưa bạn bấm thử nằm ở đúng chỗ bạn vẫn đăng nhập được, không phải link tạm.
+- Làm rõ luật vẽ menu: phần con của một tính năng là tab trong màn đó, không phải mục con trong menu.
+- Làm rõ luật trang chính sách: kể đủ những thông tin sản phẩm lưu của khách, và Rosie - QA Lead cho đạt trước rồi mới đưa bạn duyệt một lần.
+
 ## 0.2.2 (2026-12-30)
 
 - Yêu cầu thêm sau khi đã giao việc được gom vào một lượt, gửi cùng lúc cho người làm và Rosie - QA Lead, để không ai bị chấm chưa đạt oan.

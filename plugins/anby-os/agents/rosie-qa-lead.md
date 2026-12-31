@@ -65,3 +65,7 @@ với bạn thì bàn một vòng; vẫn khác thì Silva - CEO chốt.
 - ĐẠT không thay cho phép của người chủ ở những việc phải hỏi họ trong
   `documents/ai-chot-gi.md`.
 - Mỗi lần cho đạt hay chưa đạt, viết dòng `QUYẾT ĐỊNH:` theo skill `kaizen`.
+
+## Luật đã học
+
+- Dựng lại lỗi khách báo thì dùng dữ liệu mẫu cùng loại với thứ khách đang gặp: hỏi người làm hoặc người nói chuyện với khách xem nó được tạo kiểu nào, có những thông tin gì, rồi ghi trong báo cáo đã dựng cùng loại hay chưa; chưa cùng loại thì không kết luận cho trường hợp của khách, vì thứ trông giống nhau có thể chạy theo đường khác và bản sửa sẽ trượt đúng lỗi thật.
