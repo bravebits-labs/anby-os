@@ -11,7 +11,7 @@ mục `documents/` của bạn.
 bắt đầu; chưa cho phép thì đội chỉ để nháp. Ai được chốt gì nằm ở `documents/ai-chot-gi.md`.
 Muốn dừng nhắn khách hay đăng bài thì sửa "Có" thành "Chưa" trong `documents/cong-ty.md`.
 
-Phiên bản: 0.2.3 (bản thử).
+Phiên bản: 0.2.4 (bản thử).
 
 ## Chỉ làm việc trong thư mục công ty
 
@@ -24,11 +24,11 @@ Muốn Anby OS thôi làm việc ở một thư mục: xoá thư mục `.anby-os
 
 ## Cài trong Claude Code (khuyên dùng)
 
-Cách 1, nhanh nhất: tải file [`dist/anby-os-0.2.3.zip`](dist/anby-os-0.2.3.zip), mở
+Cách 1, nhanh nhất: tải file [`dist/anby-os-0.2.4.zip`](dist/anby-os-0.2.4.zip), mở
 terminal trong thư mục công ty rồi chạy:
 
 ```
-claude --plugin-dir <đường dẫn tới>/anby-os-0.2.3.zip
+claude --plugin-dir <đường dẫn tới>/anby-os-0.2.4.zip
 ```
 
 Plugin chỉ có trong phiên đó. Lần sau mở lại bằng đúng lệnh này.
@@ -56,7 +56,7 @@ báo lại giúp. Cách chắc chắn hơn lúc này là cài trong Claude Code 
 
 ## Cài trong Claude Desktop
 
-1. Tải file [`dist/anby-os-0.2.3.zip`](dist/anby-os-0.2.3.zip).
+1. Tải file [`dist/anby-os-0.2.4.zip`](dist/anby-os-0.2.4.zip).
 2. Mở Claude Desktop. Bản mới đã gộp Chat và Cowork: không còn tab Cowork riêng, cứ gõ ở màn hình chính.
 3. Vào **Customize → Plugins → Add → Upload plugin**, chọn file zip vừa tải.
 4. Gắn một thư mục trống cho công ty của bạn vào ô nhắn tin (ví dụ `Documents/Cong ty cua toi`).

@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.4 (2027-01-01)
+
+- Hỏi thêm một công cụ AI khác thì đội dùng cuộc trò chuyện tạm, kèm đủ bối cảnh nhưng không kèm dữ liệu khách, và ghi ý chính câu trả lời vào báo cáo.
+- Nora - Head of Product đếm xem có bao nhiêu khách thật sự có lý do lách luật trước khi đề xuất rào chặn, số nhỏ thì chỉ theo dõi.
+- Nora - Head of Product đưa giao diện mới ra lần lượt từng màn đã đạt, không kèm công tắc chọn giao diện cũ hay mới.
+- Làm rõ luật sửa mãi chưa hết lỗi: đội tìm trong báo cáo cũ xem từng gặp chưa, rồi tự đo trước và sau khi sửa thay vì chờ bạn bấm thử.
+- Làm rõ luật tự dùng thử: trên điện thoại thì thử vài cỡ màn, kéo ngang xem trang có thừa ra không và bấm từng nút mở menu.
+- Làm rõ luật khách hỏi giảm giá: ưu đãi đã hết hạn thì đội nói đã kết thúc, không tự nhắc tới và không hứa áp lại.
+- Làm rõ luật thông báo: bấm thông báo phải ra đúng nội dung mới, kể cả khi sản phẩm đang mở sẵn.
+- Làm rõ luật soát ảnh của Quinn - Marketing Lead: video có hình vẽ thì xem từng cảnh ở cỡ thật, nhất là tay và dáng người.
+
 ## 0.2.3 (2026-12-31)
 
 - Sửa một lần mà lỗi vẫn còn thì đội dừng đoán, hỏi máy của bạn hay khách vừa đổi gì và thử lại bản trước để đối chiếu rồi mới sửa tiếp.
